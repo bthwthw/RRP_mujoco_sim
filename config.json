@@ -1,0 +1,100 @@
+{
+  "cad": {
+    "source": "assets/final.STEP",
+    "mesh_quality": "exact",
+    "linear_deflection_mm": 0.15,
+    "angular_deflection_rad": 0.15
+  },
+  "reference": {
+    "cad_pose_is_zero": false,
+    "drawing_plane_z_m": 0.0,
+    "pen_mount_offset_m": [
+      0.008017,
+      0.0,
+      0.015
+    ],
+    "pen_length_m": 0.03873367491743086,
+    "pen_radius_m": 0.0045,
+    "pen_enabled": true,
+    "align_pen_tip_to_drawing_plane_at_q3_zero": false,
+    "align_pen_tip_to_drawing_plane_at_q3_max": true
+  },
+  "joint1": {
+    "range": [
+      -2.0943951024,
+      2.0943951024
+    ],
+    "home": 0.0,
+    "damping": 0.04,
+    "frictionloss": 0.0,
+    "kp": 3.0,
+    "forcelimit": 5.0,
+    "mass_kg": 0.3,
+    "com_m": null,
+    "diaginertia_kg_m2": null,
+    "kv": 0.28,
+    "target_filter_s": 0.25,
+    "gravity_compensation": 0.0
+  },
+  "joint2": {
+    "range": [
+      -2.0943951024,
+      2.0943951024
+    ],
+    "home": 0.0,
+    "damping": 0.025,
+    "frictionloss": 0.0,
+    "kp": 1.5,
+    "forcelimit": 5.0,
+    "mass_kg": 0.27,
+    "com_m": null,
+    "diaginertia_kg_m2": null,
+    "kv": 0.12,
+    "target_filter_s": 0.25,
+    "gravity_compensation": 0.0
+  },
+  "joint3": {
+    "range": [
+      0.0,
+      0.0252
+    ],
+    "home": 0.0,
+    "damping": 0.3,
+    "frictionloss": 0.0,
+    "kp": 180.0,
+    "forcelimit": 20.0,
+    "mass_kg": 0.08,
+    "com_m": null,
+    "diaginertia_kg_m2": null,
+    "kv": 6.5,
+    "target_filter_s": 0.16,
+    "gravity_compensation": 1.0,
+    "axis": [
+      0,
+      0,
+      -1
+    ],
+    "geometry_limits": {
+      "enabled": true,
+      "rack_top_z_m": 0.11307430019671652,
+      "rack_bottom_z_m": 0.07707430019671652,
+      "pinion_axis_z_m": 0.1013,
+      "pinion_top_z_m": 0.1088,
+      "stop_plane_z_m": 0.079,
+      "holder_top_z_m": 0.04700797511414772,
+      "selected_upward_range_from_rack_zero_m": [
+        0.0035,
+        0.0287
+      ]
+    }
+  },
+  "simulation": {
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "enable_robot_collision": false
+  }
+}

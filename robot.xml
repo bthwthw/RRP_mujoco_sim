@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="HPMR SCARA RRP">
+  <compiler angle="radian" meshdir="assets" />
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" />
+  <visual>
+    <headlight diffuse="0.8 0.8 0.8" ambient="0.3 0.3 0.3" />
+  </visual>
+  <asset>
+    <mesh name="base" file="base.stl" />
+    <mesh name="link1" file="link1.stl" />
+    <mesh name="link2" file="link2.stl" />
+    <mesh name="link3" file="link3.stl" />
+  </asset>
+  <worldbody>
+    <light pos="0.2 -0.3 0.6" dir="0 0 -1" directional="true" />
+    <geom name="drawing_plane" type="plane" size="0.4 0.4 0.01" pos="0 0 0" rgba="0.92 0.92 0.92 1" />
+    <body name="base">
+      <geom name="base_visual" type="mesh" mesh="base" rgba="0.35 0.39 0.43 1" contype="0" conaffinity="0" mass="0" />
+      <body name="link1" pos="4.8095362e-31 5.67184783e-17 0.057" gravcomp="0.0">
+        <inertial pos="0.0485 -3.27168848e-15 0.0428" mass="0.3" diaginertia="0.000619507196 0.000964316641 0.000664455837" />
+        <joint name="joint1" type="hinge" axis="0 0 1" limited="true" range="-2.0943951 2.0943951" damping="0.04" frictionloss="0.0" />
+        <geom name="link1_visual" type="mesh" mesh="link1" rgba="0.22 0.50 0.72 1" contype="0" conaffinity="0" mass="0" />
+        <body name="link2" pos="0.0895375 -9.86076132e-32 0.019" gravcomp="0.0">
+          <inertial pos="0.0492317322 0.00398403406 0.00769470249" mass="0.27" diaginertia="0.000280338552 0.000619199748 0.000707128457" />
+          <joint name="joint2" type="hinge" axis="0 0 1" limited="true" range="-2.0943951 2.0943951" damping="0.025" frictionloss="0.0" />
+          <geom name="link2_visual" type="mesh" mesh="link2" rgba="0.35 0.66 0.65 1" contype="0" conaffinity="0" mass="0" />
+          <body name="link3" pos="0.125962888 0.0103883623 -0.0120663251" gravcomp="1.0">
+            <inertial pos="-0.00804802661 -0.000481435383 0.0171398134" mass="0.08" diaginertia="6.57076653e-05 7.12725622e-05 9.31070486e-06" />
+            <joint name="joint3" type="slide" axis="0 0 -1" limited="true" range="0 0.0252" damping="0.3" frictionloss="0.0" />
+            <geom name="link3_visual" type="mesh" mesh="link3" rgba="0.85 0.58 0.28 1" contype="0" conaffinity="0" mass="0" />
+            <geom name="pen" type="cylinder" size="0.0045 0.0193668375" pos="0 0 -0.0193668375" rgba="0.13 0.13 0.16 1" contype="0" conaffinity="0" mass="0" />
+            <site name="pen_tcp" type="sphere" size="0.0025" pos="0 0 -0.0387336749" rgba="1 0.1 0.1 1" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="q1_target" joint="joint1" kp="3.0" kv="0.28" timeconst="0.25" ctrllimited="true" ctrlrange="-2.0943951 2.0943951" forcelimited="true" forcerange="-5 5" />
+    <position name="q2_target" joint="joint2" kp="1.5" kv="0.12" timeconst="0.25" ctrllimited="true" ctrlrange="-2.0943951 2.0943951" forcelimited="true" forcerange="-5 5" />
+    <position name="q3_target" joint="joint3" kp="180.0" kv="6.5" timeconst="0.16" ctrllimited="true" ctrlrange="0 0.0252" forcelimited="true" forcerange="-20 20" />
+  </actuator>
+  <sensor>
+    <jointpos name="q1_pos" joint="joint1" />
+    <jointvel name="q1_vel" joint="joint1" />
+    <jointpos name="q2_pos" joint="joint2" />
+    <jointvel name="q2_vel" joint="joint2" />
+    <jointpos name="q3_pos" joint="joint3" />
+    <jointvel name="q3_vel" joint="joint3" />
+    <framepos name="tcp_position" objtype="site" objname="pen_tcp" />
+  </sensor>
+  <keyframe>
+    <key name="home" qpos="0 0 0" ctrl="0 0 0" act="0 0 0" />
+    <key name="q3_max_down" qpos="0 0 0.0252" ctrl="0 0 0.0252" act="0 0 0.0252" />
+  </keyframe>
+</mujoco>

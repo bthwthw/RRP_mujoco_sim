@@ -1,0 +1,3 @@
+numpy>=1.24
+mujoco>=3.2
+# Optional for full-detail STEP tessellation: pip install cadquery

@@ -1,0 +1,143 @@
+{
+  "mesh_quality": "exact",
+  "part_counts": {
+    "base": 12,
+    "link1": 9,
+    "link2": 9,
+    "link3": 3
+  },
+  "part_names": {
+    "base": [
+      "base.ipt",
+      "Standoff M3 M-M H 35mm.stp",
+      "Standoff M3 M-M H 35mm.stp",
+      "Standoff M3 M-M H 35mm.stp",
+      "Standoff M3 M-M H 35mm.stp",
+      "lamina_inferior.ipt",
+      "lamina_motor_superior.ipt",
+      "Standoff M3 M-M H 25mm.stp",
+      "Standoff M3 M-M H 25mm.stp",
+      "motor_1.ipt",
+      "coc_giu_bat_dan",
+      "bat_dan_8x16x7"
+    ],
+    "link1": [
+      "truc",
+      "puly",
+      "lamina_superior.ipt",
+      "lamina_motor_superior.ipt",
+      "Standoff M3 M-M H 25mm.stp",
+      "Standoff M3 M-M H 25mm.stp",
+      "motor_1.ipt",
+      "coc_giu_bat_dan",
+      "bat_dan_8x16x7"
+    ],
+    "link2": [
+      "truc",
+      "puly",
+      "Part2_new",
+      "soporte_pinza.ipt",
+      "lamina-1 - copia.ipt",
+      "lamina-1 - copia.ipt",
+      "SS0.5-28A.ipt",
+      "ga25-370_gear_motor.ipt",
+      "Motor Hub.ipt"
+    ],
+    "link3": [
+      "cremallera1.ipt",
+      "SR0.5-100.ipt",
+      "union.ipt"
+    ]
+  },
+  "cad_to_world_origin_mm": [
+    633.4995390341858,
+    832.4329703898286,
+    1268.144895984599
+  ],
+  "cad_to_world_axes_columns": [
+    [
+      -1.0,
+      1.0576281956408346e-15,
+      -1.232595164407831e-32
+    ],
+    [
+      0.0,
+      -6.982962677686292e-15,
+      1.0
+    ],
+    [
+      1.0576281956408346e-15,
+      1.0,
+      6.982962677686292e-15
+    ]
+  ],
+  "joint1_axis_cad": [
+    -1.232595164407831e-32,
+    1.0,
+    6.982962677686292e-15
+  ],
+  "joint2_axis_cad": [
+    -1.232595164407831e-32,
+    1.0,
+    6.982962677686292e-15
+  ],
+  "joint1_xyz_m": [
+    4.809536201905006e-31,
+    5.671847825837248e-17,
+    0.05699999999999614
+  ],
+  "joint2_xyz_m": [
+    0.08953750000000048,
+    5.671847825837238e-17,
+    0.07599999999999625
+  ],
+  "joint3_reference_xyz_m": [
+    0.21550038806240107,
+    0.010388362339993996,
+    0.06393367491743086
+  ],
+  "joint3_cad_reference_xyz_m": [
+    0.21550038806240107,
+    0.010388362339993996,
+    0.047007975114147386
+  ],
+  "q3_geometry_limits": {
+    "enabled": true,
+    "rack_top_z_m": 0.11307430019671652,
+    "rack_bottom_z_m": 0.07707430019671652,
+    "pinion_axis_z_m": 0.1013,
+    "pinion_top_z_m": 0.1088,
+    "stop_plane_z_m": 0.079,
+    "holder_top_z_m": 0.04700797511414772,
+    "selected_upward_range_from_rack_zero_m": [
+      0.0035,
+      0.0287
+    ],
+    "rack_zero_shift_from_cad_m": -0.01177430019671652,
+    "zero_shift_from_cad_m": 0.01692569980328348,
+    "upper_stop_shift_from_cad_m": 0.03199202488585228,
+    "mechanical_range_from_rack_zero_up_m": [
+      0.0,
+      0.0437663250825688
+    ],
+    "rack_center_engagement_range_from_rack_zero_up_m": [
+      0.0,
+      0.036000000000000004
+    ],
+    "operating_range_m": [
+      0.0,
+      0.0252
+    ],
+    "note": "User-selected operating limits from visual inspection; q3=0 at raised endpoint and positive down. Full CAD mechanical range is reference only."
+  },
+  "pen_length_m": 0.03873367491743086,
+  "L1_axis_distance_m": 0.08953750000000048,
+  "L2_to_provisional_pen_mount_m": 0.12639053461841146,
+  "provisional_pen_mount_xyz_m": [
+    0.21550038806240107,
+    0.010388362339993996,
+    0.047007975114147386
+  ],
+  "joint3_origin_note": "q3=0 at user-selected raised endpoint; q3 positive downward",
+  "mesh_source": "final.STEP; original export groups verified, then joint3 fixed motor/guide parts reassigned to link2"
+}
